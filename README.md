@@ -1,6 +1,6 @@
-# Lanikai SV
+# Mr. Kilauea SV
 
-Gatsby blog site to practice coding skills.
+A personal blog about software testing, automation, career growth, and personal experiences.
 
 ## Features
 
@@ -13,12 +13,14 @@ Gatsby blog site to practice coding skills.
 ## Design Highlights
 
 ### Color Gradients
+
 - **Header Gradient**: Soft pastel gradient header
 - **Background**: Consistent, accessible background color
 - **Accent Gradients**: Gradient text effects for headings and important elements
 - **Smooth Transitions**: Elegant transitions between UI states
 
 ### Typography & Layout
+
 - **Modern Typography**: Clean, readable fonts with proper hierarchy
 - **Responsive Grid**: Flexible grid system that adapts to different screen sizes
 
@@ -34,16 +36,19 @@ Gatsby blog site to practice coding skills.
 ## Getting Started
 
 1. Install dependencies:
+
    ```bash
    yarn install
    ```
 
 2. Start the development server:
+
    ```bash
    yarn develop
    ```
 
 3. Build for production:
+
    ```bash
    yarn build
    ```
@@ -64,6 +69,6 @@ The implementation uses:
 ## Color Accessibility
 
 All color combinations meet WCAG 2.1 AA contrast requirements:
+
 - **Light Mode**: 4.5:1 contrast ratio minimum
 - **Gradient Backgrounds**: Tested at all color-stop points for accessibility
-

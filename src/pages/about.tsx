@@ -1,5 +1,4 @@
 import type { HeadFC, PageProps } from "gatsby";
-// biome-ignore lint/style/useImportType: <explanation>
 import React from "react";
 import Layout from "../components/layout";
 import {
@@ -19,24 +18,32 @@ const AboutPage = (): JSX.Element => {
 				className={blogPostTitle}
 				style={{ fontSize: "2.5rem", marginBottom: "1.5rem" }}
 			>
-				About Lanikai SV
+				About Me
 			</h1>
-			<div
-				className={blogPostDate}
-				style={{ fontSize: "1.25rem", marginBottom: "2.5rem" }}
-			>
-				We are a team of passionate individuals dedicated to creating amazing
-				digital experiences.
+
+			<div className={blogPostExcerpt} style={{ marginBottom: "2rem" }}>
+				Hi! I'm Ricardo — a Senior QA Automation/SDET consultant with over five
+				years of experience helping teams deliver stable, high-quality software.
+				I focus on building robust test automation frameworks, improving CI/CD
+				pipelines, and driving quality practices that actually support fast
+				product delivery.
+			</div>
+
+			<div className={blogPostExcerpt} style={{ marginBottom: "2rem" }}>
+				Outside of tech, I help my girlfriend with her beauty and skincare
+				business, <strong>Nani's Essentials</strong>, where I contribute on the
+				accounting, innovation, and IT side. She's the entrepreneur; I'm the
+				behind-the-scenes problem-solver who enjoys supporting her journey.
+			</div>
+
+			<div className={blogPostExcerpt} style={{ marginBottom: "2rem" }}>
+				This blog is where I share what I've learned across both worlds —
+				software, testing, career growth, and the personal experiences that
+				shape it all. Thanks for reading!
 			</div>
 
 			<div className={blogPostExcerpt} style={{ marginBottom: "2.5rem" }}>
-				Our mission is to provide our customers with unique and beautiful pieces
-				that they can cherish for a lifetime. We believe in the power of
-				thoughtful design and quality craftsmanship.
-			</div>
-
-			<div className={blogPostExcerpt} style={{ marginBottom: "2.5rem" }}>
-				<strong>Our Values:</strong>
+				<strong>A bit more about me:</strong>
 				<ul
 					style={{
 						margin: "0.5rem 0 0 1.5rem",
@@ -44,17 +51,42 @@ const AboutPage = (): JSX.Element => {
 						fontSize: "1.1rem",
 					}}
 				>
-					<li>Quality craftsmanship</li>
-					<li>Innovative design</li>
-					<li>Customer satisfaction</li>
-					<li>Sustainable practices</li>
+					<li>
+						I have one cat, and my girlfriend has one as well — they keep us
+						entertained
+					</li>
+					<li>
+						I watch quite a few animes and have been reading a lot of books
+						lately
+					</li>
+					<li>I'm passionate about financial literacy and personal growth</li>
 				</ul>
 			</div>
 
 			<div className={blogPostExcerpt}>
-				<strong>Get in Touch:</strong> Interested in working with us? We'd love
-				to hear from you. Reach out to learn more about our services and how we
-				can help bring your vision to life.
+				<strong>Get in Touch:</strong> Want to connect? Feel free to reach out
+				at{" "}
+				<a
+					href="mailto:hi@rcastaneda.dev"
+					style={{ color: "#ffa7c4", textDecoration: "none" }}
+				>
+					hi@rcastaneda.dev
+				</a>
+			</div>
+
+			<div
+				className={blogPostExcerpt}
+				style={{ marginTop: "2.5rem", fontSize: "0.95rem", opacity: 0.8 }}
+			>
+				<strong>Credits:</strong> This blog's design was inspired by{" "}
+				<a
+					href="https://overreacted.io/"
+					target="_blank"
+					rel="noopener noreferrer"
+					style={{ color: "#ffa7c4", textDecoration: "none" }}
+				>
+					Dan Abramov's Overreacted
+				</a>
 			</div>
 		</Layout>
 	);

@@ -35,14 +35,14 @@ const Seo = ({ title, description, pathname, children }: SeoProps) => {
 			<meta name="description" content={seo.description} />
 			<meta name="image" content={seo.image} />
 			<meta name="twitter:card" content="summary_large_image" />
-			<meta name="twitter:title" content={seo.title || "LanikaiSV"} />
+			<meta name="twitter:title" content={seo.title || "Mr. Kilauea SV"} />
 			<meta
 				name="twitter:url"
-				content={seo.url || "https://lanikaisv.netlify.app/"}
+				content={seo.url || "https://mrkilaueasv.netlify.app/"}
 			/>
 			<meta
 				name="twitter:description"
-				content={seo.description || "LanikaiSV"}
+				content={seo.description || "Mr. Kilauea SV"}
 			/>
 			<meta name="twitter:image" content={seo.image} />
 			<meta name="twitter:creator" content={seo.twitterUsername} />
