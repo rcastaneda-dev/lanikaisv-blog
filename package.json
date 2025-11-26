@@ -1,8 +1,8 @@
 {
-	"name": "lanikai-sv",
+	"name": "mrkilauea-sv",
 	"version": "1.0.0",
 	"private": true,
-	"description": "lanikai-sv",
+	"description": "mrkilauea-sv",
 	"author": "Ricardo Castaneda",
 	"keywords": ["gatsby"],
 	"scripts": {

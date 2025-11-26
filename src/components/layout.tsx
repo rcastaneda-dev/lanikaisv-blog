@@ -43,7 +43,7 @@ const Layout = ({ pageTitle = "", children }: LayoutProps) => {
 	return (
 		<div className={container}>
 			<div className={headerBar}>
-				<h1 className={headerTitle}>lanikaisv</h1>
+				<h1 className={headerTitle}>mrkilaueasv</h1>
 				<ul className={navLinks}>
 					<li className={navLinkItem}>
 						<Link to="/" className={navLinkText}>
@@ -63,7 +63,14 @@ const Layout = ({ pageTitle = "", children }: LayoutProps) => {
 				</ul>
 				<div className={headerByline}>
 					<span>by</span>
-					<img src={avatarImg} alt="Author avatar" className={headerAvatar} />
+					<a
+						href="https://rcastaneda.dev"
+						target="_blank"
+						rel="noopener noreferrer"
+						style={{ cursor: "pointer" }}
+					>
+						<img src={avatarImg} alt="Author avatar" className={headerAvatar} />
+					</a>
 				</div>
 			</div>
 
@@ -74,7 +81,8 @@ const Layout = ({ pageTitle = "", children }: LayoutProps) => {
 
 			<footer className={footer}>
 				<p>
-					&copy; {new Date().getFullYear()} LanikaiSV. Built with Gatsby and ❤️
+					&copy; {new Date().getFullYear()} Mr. Kilauea SV. Built with Gatsby
+					and ❤️
 				</p>
 			</footer>
 		</div>

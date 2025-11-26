@@ -3,11 +3,11 @@ import type { GatsbyConfig } from "gatsby";
 const config: GatsbyConfig = {
 	siteMetadata: {
 		description:
-			"Lanikai SV is a jewelry brand that specializes in selling high-quality, handcrafted jewelry. Our mission is to provide our customers with unique and beautiful pieces that they can cherish for a lifetime.",
-		image: "/images/lanikai.png",
-		siteUrl: "https://lanikaisv.netlify.app/",
-		title: "Lanikai SV",
-		twitterUsername: "@lanikaisv",
+			"Mr. Kilauea SV - A blog about software testing, automation, career growth, and personal experiences by Ricardo Castaneda.",
+		image: "/images/mrkilauea.png",
+		siteUrl: "https://mrkilaueasv.netlify.app/",
+		title: "Mr. Kilauea SV",
+		twitterUsername: "@mrkilaueasv",
 	},
 	graphqlTypegen: true,
 	plugins: [
